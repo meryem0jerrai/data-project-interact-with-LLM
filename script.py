@@ -1,7 +1,7 @@
 import re
 from datetime import datetime
 
-path = r"C:\Users\merye\Desktop\datalarger.txt"
+path = "datalarger.txt"
 sentences = []
 
 with open(path, 'r', encoding='utf-8') as f: 
