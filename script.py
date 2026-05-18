@@ -18,6 +18,7 @@ with open(path, 'r', encoding='utf-8') as f:
          end_dt = datetime.strptime(endDate_match.group(1), date_format)
          diff = end_dt - start_dt
          minutes = diff.total_seconds() / 60
+         
          #Le {startDate_match.group(1)[:10]} a
          sentence = f"Le {startDate_match.group(1)[:10]} a {startDate_match.group(1)[11:19]}, Meryem a fait {value_match.group(1)} pas pendant {round(minutes, 2)} minutes. "
          sentences.append(sentence)
